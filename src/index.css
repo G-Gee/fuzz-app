@@ -1,0 +1,11 @@
+/* Basic global styles for Fuzz App */
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  background: #f7f7f7;
+}
+
+a {
+  color: #002366;
+  text-decoration: none;
+}

@@ -1,59 +1,64 @@
-# Fuzz App
+# Fuzz App: Westmont College Mentorship Platform
 
-## Overview
-Fuzz App is a React application designed to facilitate interactions between users, allowing them to submit questions and requests for mentorship. The application features a clean and intuitive interface, making it easy for users to navigate and engage with the content.
+## 🌿 App Purpose
+Fuzz is a community-driven mentorship app for incoming freshmen at Westmont College. It allows students to:
+- Connect with mentors based on interests and topics
+- Ask questions and receive answers from mentors
+- Use an AI chatbot for Westmont-specific FAQs
+- Communicate via direct messaging (DM)
 
-## Project Structure
-The project is organized as follows:
+## 🧩 Core Features
+- User authentication (students must use @westmont.edu email; mentors need admin approval)
+- Student and mentor profiles (name, email, major, hometown, profile photo, interests/tags, availability)
+- Mentor matching based on shared tags and demographics
+- Ask Questions board with tags (topics like Basketball, Dorms, Faith)
+- Grouped feeds for questions and answers by topic
+- AI chatbot component (simulate initially; GPT-4 integration later)
+- 1:1 Direct Messaging between students and mentors
+- Admin dashboard for mentor approvals and content moderation
 
-```
-fuzz-app
-├── public
-│   └── index.html          # Main HTML file for the application
-├── src
-│   ├── components          # Contains all UI components
-│   │   ├── Header.tsx     # Header component with logo and navigation
-│   │   ├── Footer.tsx     # Footer component with copyright and links
-│   │   ├── FuzzList.tsx   # Component to display a list of items
-│   │   ├── FuzzItem.tsx   # Component representing a single item in the list
-│   │   └── FuzzForm.tsx   # Form component for submitting new items
-│   ├── App.tsx            # Main application component
-│   ├── index.tsx          # Entry point of the React application
-│   ├── types               # TypeScript interfaces and types
-│   │   └── index.ts       # Contains User, Question, and Mentor types
-│   └── wireframe.md       # Wireframe specifications and UI component descriptions
-├── package.json            # npm configuration file
-├── tsconfig.json           # TypeScript configuration file
-└── README.md               # Project documentation
-```
+## 🎨 Design System
+- Primary color: Deep Westmont Blue (#002366)
+- Accent color: Sunrise Orange (#F5A623)
+- Font: Inter, sans-serif
+- Style: Minimalist, rounded UI, mobile-first design
 
-## Setup Instructions
-1. **Clone the repository:**
-   ```bash
-   git clone <repository-url>
-   cd fuzz-app
-   ```
+## 🏗️ Tech Stack
+- React (frontend)
+- Context API or Redux (state management)
+- Firebase or Supabase (backend for auth, data, chat)
+- CSS Modules or Tailwind CSS (styling)
+- Git for version control
 
-2. **Install dependencies:**
-   ```bash
+## 📁 Project Structure
+- /src/components (feature-based UI components)
+- /src/data (mock data for mentors, questions, tags)
+- /src/styles (theme.js for colors, global styles)
+- /src/utils (auth.js, api.js for backend logic)
+- App.tsx (main app)
+- index.tsx (ReactDOM render)
+
+## 🚀 Getting Started
+1. Install dependencies:
+   ```zsh
    npm install
    ```
-
-3. **Run the application:**
-   ```bash
-   npm start
+2. Start the development server:
+   ```zsh
+   npm run dev
    ```
+3. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-4. **Open your browser:**
-   Navigate to `http://localhost:3000` to view the application.
-
-## Features
-- User-friendly interface for submitting questions and mentor requests.
-- List view for displaying submitted items.
-- Responsive design for optimal viewing on various devices.
-
-## Contribution
-Contributions are welcome! Please open an issue or submit a pull request for any enhancements or bug fixes.
-
-## License
-This project is licensed under the MIT License. See the LICENSE file for details.
+## 🧠 Copilot Directives
+// Create a signup form with email validation (must use @westmont.edu for students)
+// Build a mentor profile card with profile photo, name, major, mentorship topics
+// Filter mentors by shared interests/tags using .filter() in JavaScript
+// Create a multi-select bubble UI component for tags
+// Create a question form with tag selection, linked to user profile
+// Build a group feed page that filters questions by tag
+// Create a chat component with user-to-user messaging
+// Style all buttons with rounded corners, deep blue background, white text
+// Add a dark mode toggle with matching color palette
+// Implement a state hook to manage user role (student/mentor/admin)
+// Create admin approval logic for mentors (approved = true/false)
+// Set up Firebase authentication and Firestore schema for users, questions, and messages

@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Production builds
+build/
+dist/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Test coverage
+coverage/

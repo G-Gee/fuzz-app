@@ -4,12 +4,20 @@ export interface User {
   email: string;
 }
 
+export interface Answer {
+  text: string;
+  mentor: string; // mentor name or id
+  timestamp: string;
+}
+
 export interface Question {
   id: string;
   title: string;
   content: string;
+  tags: string[];
   author: User;
-  createdAt: Date;
+  createdAt: string;
+  answers: Answer[];
 }
 
 export interface Mentor {
@@ -17,4 +25,11 @@ export interface Mentor {
   name: string;
   expertise: string[];
   available: boolean;
+}
+
+export interface FuzzItemProps {
+  id: string | number;
+  title: string;
+  description: string;
+  onClick: () => void;
 }

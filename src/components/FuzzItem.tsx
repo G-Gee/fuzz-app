@@ -1,10 +1,5 @@
 import React from 'react';
-
-interface FuzzItemProps {
-    title: string;
-    description: string;
-    onClick: () => void;
-}
+import { FuzzItemProps } from '../types';
 
 const FuzzItem: React.FC<FuzzItemProps> = ({ title, description, onClick }) => {
     return (
